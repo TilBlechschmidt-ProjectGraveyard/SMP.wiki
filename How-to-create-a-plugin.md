@@ -10,24 +10,22 @@ module.exports = {
   load: function (pluginConfig, programConfig, callback) {
     cfg = pluginConfig;
     programCfg = programConfig;
-    //Do things like setting up GPIOs, starting services etc.
     callback();
   }
 
 }
 ```
-In case an error occurs in your load function you can call the callback with either `true` or a `String`. You don't need to print out the error yourself its handled by the main script.
 
 
 **Unload**
 ```
 module.exports = {
   unload: function (callback) {
-    //Do things like resetting GPIOs, stopping services etc.
     callback();
   }
 }
 ```
+In case an error occurs in your load/unload function you can call the callback with either `true` or a `String`. You don't need to print out the error yourself its handled by the main script.
 
 
 **Channel**
