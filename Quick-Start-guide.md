@@ -10,6 +10,8 @@ Then:
   * In case you are on Linux (or use GNU sed) you can just run ./fixAnyMesh.sh
 * To start smartHome `node lib/smartHome.js`
 
+
+
 Startup options:
 
 `--debug logLevel` - Overwrite the log level defined in settings.json
