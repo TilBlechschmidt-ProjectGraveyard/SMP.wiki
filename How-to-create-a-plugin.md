@@ -48,4 +48,4 @@ module.exports = {
   }
 }
 ```
-You can define each network channel that your plugin needs in the `channel` object and set the value to a `function` that gets called whenever a message is received.
+You can define each network channel that your plugin needs in the `channel` object and set the value to a `function` that gets called whenever a message is received. A channel can only be used by one plugin and only one callback can be defined.
