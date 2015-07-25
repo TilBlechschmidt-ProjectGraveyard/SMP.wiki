@@ -1,4 +1,3 @@
-# How to create a plugin
 In a plugin you can provide multiple functions for specific events.
 
 ### Load
