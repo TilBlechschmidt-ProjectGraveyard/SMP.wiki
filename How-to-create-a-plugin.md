@@ -26,11 +26,11 @@ var log = require('lib/log');
 module.exports = {
   channel: {
 
-    cone: function (msg) {
+    cOne: function (msg) {
       log.plugin.debug("Channel One: " + msg);
     },
 
-    ctwo: function (msg) {
+    cTwo: function (msg) {
       log.plugin.debug("Channel Two: " + msg);
     }
 
