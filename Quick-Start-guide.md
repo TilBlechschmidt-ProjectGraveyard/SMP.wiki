@@ -8,4 +8,5 @@ Then:
 * Install: `cd smartHome && ./install.sh`
 * Start: `node lib/smartHome.js`
 
-Note: The install script requires GNU sed (default on Linux, needs to be installed on OS X)
+Note: The install script requires GNU sed!
+      (needs to be installed on OS X)
