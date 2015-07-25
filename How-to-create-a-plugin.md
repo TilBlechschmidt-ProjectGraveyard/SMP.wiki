@@ -30,6 +30,8 @@ module.exports = {
 In case an error occurs in your load/unload function you can call the callback with either `true` or a `String`. You don't need to print out the error yourself its handled by the main script.
 
 
+***
+
 **Channel**
 ```
 var log = require('lib/log');
