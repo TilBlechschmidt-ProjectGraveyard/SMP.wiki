@@ -11,4 +11,5 @@ Then:
 * To start smartHome `node lib/smartHome.js`
 
 Startup options:
+
 `--debug logLevel` - Overwrite the log level defined in settings.json
