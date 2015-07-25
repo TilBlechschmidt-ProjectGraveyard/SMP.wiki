@@ -1,11 +1,13 @@
-First you need to install:
-* git
-* nodeJS
-* wiringPi (in case you want to use the gpio plugin)
+The installation is pretty straightforward. 
 
-Then:
-* Download: `git clone https://github.com/TheMegaTB/smartHome.git`
-* Install: `cd smartHome && ./install.sh`
-* Start: `node lib/smartHome.js`
+Just execute this script: 
+```
+sudo apt-get install git nodejs wiringPi
 
-Note: The install script requires GNU sed (needs to be installed on OS X).
+git clone https://github.com/TheMegaTB/smartHome.git
+cd smartHome
+
+./install.sh  #NOTE: This requires GNU sed which is only preinstalled on linux!
+
+node lib/smartHome.js
+```
