@@ -11,7 +11,6 @@ module.exports = {
   load: function (pluginConfig, programConfig, callback) {
     cfg = pluginConfig;
     programCfg = programConfig;
-    
     callback();
   }
 
@@ -25,7 +24,6 @@ In case an error occurs in your load function you can call the callback with eit
 var log = require('lib/log');
 
 module.exports = {
-
   channel: {
 
     cone: function (msg) {
@@ -37,6 +35,6 @@ module.exports = {
     }
 
   }
-
 }
 ```
+You can define each network channel that your plugin needs in the `channel` object and set the value to a `function` that gets called whenever a message is received.
