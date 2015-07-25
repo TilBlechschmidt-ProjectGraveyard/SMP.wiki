@@ -1,6 +1,6 @@
-**In a plugin you can provide multiple functions for specific events:**
+##### In a plugin you can provide multiple functions for specific events:
 
-##### Load
+**Load**
 ```
 var cfg = null
 var programCfg = null;
@@ -18,7 +18,7 @@ module.exports = {
 In case an error occurs in your load function you can call the callback with either `true` or a `String`. You don't need to print out the error yourself its handled by the main script.
 
 
-##### Channel
+**Channel**
 ```
 var log = require('lib/log');
 
