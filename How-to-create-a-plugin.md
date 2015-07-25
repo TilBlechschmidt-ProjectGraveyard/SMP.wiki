@@ -1,0 +1,33 @@
+# How to create a plugin
+In a plugin you can provide multiple functions for specific events.
+
+### Load
+```
+var cfg = null
+    , programCfg = null;
+module.exports = {
+  load: function (pluginConfig, programConfig, callback) {
+    cfg = pluginConfig;
+    programCfg = programConfig;
+    callback();
+  }
+}
+```
+In case an error occurs in your load function you can call the callback with either `true` or a `String`.
+
+
+### Channel
+```
+var log = require('lib/log');
+
+module.exports = {
+  channel: {
+    cone: function (msg) {
+      log.plugin.debug("Channel One: " + msg);
+    },
+    ctwo: function (msg) {
+      log.plugin.debug("Channel Two: " + msg);
+    }
+  }
+}
+```
