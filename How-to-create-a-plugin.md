@@ -1,4 +1,4 @@
-#### In a plugin you can provide multiple functions for specific events:
+### Events:
 
 **Load**
 ```
